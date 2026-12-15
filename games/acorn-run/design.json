@@ -1,0 +1,163 @@
+{
+  "schema": "model-studio/design@1",
+  "title": "Mossy Run",
+  "pitch": "Guide Kelwick across 3 hand-built levels.",
+  "genre": "platformer",
+  "requested_genre": null,
+  "theme": "forest",
+  "hero_name": "Kelwick",
+  "boss_name": "Thornback Elder",
+  "mechanics": [
+    "run and variable-height jump",
+    "coyote time and jump buffering",
+    "stomp enemies",
+    "collect sparks for points",
+    "spikes and pits",
+    "checkpoints"
+  ],
+  "controls": {
+    "Move": "Arrow keys / A-D",
+    "Jump": "Space / Up / W",
+    "Pause": "P",
+    "Mute": "M"
+  },
+  "entities": [
+    {
+      "id": "player",
+      "sprite": "player",
+      "role": "player",
+      "name": "Kelwick",
+      "description": "the hero: runs, jumps, stomps enemies"
+    },
+    {
+      "id": "walker",
+      "sprite": "walker",
+      "role": "enemy",
+      "name": "Crawler",
+      "description": "patrols platforms and turns at edges; stomp it"
+    },
+    {
+      "id": "flyer",
+      "sprite": "flyer",
+      "role": "enemy",
+      "name": "Flutter",
+      "description": "hovers in a figure-eight; stomp it"
+    },
+    {
+      "id": "boss",
+      "sprite": "boss",
+      "role": "boss",
+      "name": "Thornback Elder",
+      "description": "big guardian that charges and leaps; stomp it several times"
+    },
+    {
+      "id": "tile",
+      "sprite": "tile",
+      "role": "terrain",
+      "name": "Ground block",
+      "description": "solid ground"
+    },
+    {
+      "id": "platform",
+      "sprite": "platform",
+      "role": "terrain",
+      "name": "Ledge",
+      "description": "one-way platform you can jump through from below"
+    },
+    {
+      "id": "spike",
+      "sprite": "spike",
+      "role": "hazard",
+      "name": "Spikes",
+      "description": "hurts on touch"
+    },
+    {
+      "id": "coin",
+      "sprite": "coin",
+      "role": "pickup",
+      "name": "Spark",
+      "description": "collectible worth 50 points"
+    },
+    {
+      "id": "goal",
+      "sprite": "goal",
+      "role": "goal",
+      "name": "Beacon flag",
+      "description": "touch to finish the level (locked until the boss falls)"
+    }
+  ],
+  "levels": {
+    "count": 3,
+    "waves_per_level": null,
+    "boss": false,
+    "notes": "difficulty ramps each level"
+  },
+  "win": "Reach the beacon at the end of the final level.",
+  "lose": "Game over when you run out of lives.",
+  "style": {
+    "theme": "forest",
+    "palette": {
+      "bg": "#14281d",
+      "surface": "#355834",
+      "primary": "#8fc93a",
+      "secondary": "#e4572e",
+      "accent": "#ffc914",
+      "danger": "#d62828",
+      "highlight": "#f1faee",
+      "text": "#e9f5db"
+    },
+    "shape_language": "rounded organic blobs, leaf-like curves, chunky outlines",
+    "mood": "playful, bright",
+    "line": "bold outlines in the bg color, flat fills, simple readable silhouettes",
+    "rules": [
+      "player always uses primary",
+      "enemies use secondary",
+      "danger/projectiles use danger",
+      "pickups use accent",
+      "terrain uses surface",
+      "no text inside sprites"
+    ]
+  },
+  "audio": {
+    "mood": "playful, bright",
+    "cues": [
+      {
+        "id": "jump"
+      },
+      {
+        "id": "coin"
+      },
+      {
+        "id": "hit"
+      },
+      {
+        "id": "hurt"
+      },
+      {
+        "id": "explode"
+      },
+      {
+        "id": "boss"
+      },
+      {
+        "id": "clear"
+      },
+      {
+        "id": "win"
+      },
+      {
+        "id": "lose"
+      }
+    ]
+  },
+  "params": {
+    "lives": 3,
+    "runSpeed": 230,
+    "jumpVelocity": 540,
+    "gravity": 1450,
+    "enemySpeed": 70,
+    "bossHp": 3
+  },
+  "source_prompt": "a cozy forest platformer with three levels where a fox collects acorns",
+  "ip_notice": null
+}

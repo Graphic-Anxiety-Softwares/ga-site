@@ -37,6 +37,10 @@ def page(title, body, desc):
 
 def venture_page(v):
     pts = "".join(f"<li>{E(p)}</li>" for p in v["points"])
+    demos = ""
+    if v.get("demos"):
+        links = "".join(f'<a class="card" href="{E(u)}"><h3>{E(t)}</h3><p>Open demo</p></a>' for t, u in v["demos"])
+        demos = f'<h2 style="margin-top:44px">See it work</h2><p class="sub">{E(v.get("demo_note", ""))}</p><div class="grid">{links}</div>' 
     tag = "Early access" if v["status"] == "live" else "Coming soon"
     body = f"""<span class="tag">{tag}</span><h1>{E(v['headline'])}</h1><p class="sub">{E(v['sub'])}</p><ul class="pts">{pts}</ul>
 <form onsubmit="join(event,'{v['id']}')"><strong>{E(v['cta'])}</strong>
@@ -44,7 +48,7 @@ def venture_page(v):
 <input name="role" maxlength="80" placeholder="Your role (optional)">
 <label class="chk"><input type="checkbox" name="pay"> I'd pay for this if it works as described</label>
 <textarea name="note" maxlength="500" rows="3" placeholder="What would make this worth paying for? (optional)"></textarea>
-<button type="submit">{E(v['cta'])}</button><div class="msg" aria-live="polite"></div></form>"""
+<button type="submit">{E(v['cta'])}</button><div class="msg" aria-live="polite"></div></form>{demos}"""
     return page(f"{v['name']} | Meridian", body, v["sub"])
 
 def index(vs):

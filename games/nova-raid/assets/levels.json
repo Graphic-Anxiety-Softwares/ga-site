@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Outer Belt",
+    "waves": [
+      {
+        "enemies": [
+          {
+            "type": "grunt",
+            "count": 6,
+            "pattern": "line",
+            "speed": 1.0
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "type": "weaver",
+            "count": 4,
+            "pattern": "sine",
+            "speed": 1.03
+          },
+          {
+            "type": "grunt",
+            "count": 5,
+            "pattern": "v",
+            "speed": 1.03
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "type": "gunner",
+            "count": 2,
+            "pattern": "swoop",
+            "speed": 1.05
+          },
+          {
+            "type": "weaver",
+            "count": 5,
+            "pattern": "sine",
+            "speed": 1.05
+          }
+        ]
+      },
+      {
+        "boss": true,
+        "enemies": [
+          {
+            "type": "grunt",
+            "count": 4,
+            "pattern": "swoop"
+          }
+        ]
+      }
+    ]
+  }
+]

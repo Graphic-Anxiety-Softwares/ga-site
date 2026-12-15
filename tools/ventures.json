@@ -1,22 +1,102 @@
 [
- {"id": "meridian_local", "name": "Meridian Local", "status": "live", "headline": "Your company's data, understood in an afternoon",
+ {
+  "id": "meridian_local",
+  "name": "Meridian Local",
+  "status": "live",
+  "headline": "Your company's data, understood in an afternoon",
   "sub": "Point it at your CRM, ERP and ticketing exports. It works out how everything connects, shows its reasoning, and answers questions with the exact records behind each answer. Runs on your machine with your own AI key.",
-  "points": ["Finds the same customer across systems, even with different ID formats", "Every answer cites its source rows", "Suggested changes wait for a person to approve them", "Your data never leaves your machine"],
-  "cta": "Get early access"},
- {"id": "model_studio", "name": "Model Studio", "status": "test", "headline": "Describe a game. Get a playable build.",
+  "points": [
+   "Finds the same customer across systems, even with different ID formats",
+   "Every answer cites its source rows",
+   "Suggested changes wait for a person to approve them",
+   "Your data never leaves your machine"
+  ],
+  "cta": "Get early access"
+ },
+ {
+  "id": "model_studio",
+  "name": "Model Studio",
+  "status": "test",
+  "headline": "Describe a game. Get a playable build.",
   "sub": "One conversation. Each part of your project goes to the AI that's best at it: code, sprites, music, sound and levels. A shared style guide keeps it looking like one game, and you see exactly what every part cost.",
-  "points": ["Uses free models first, your paid keys only within a cap you set", "One art style across every asset", "Playable build, not a pile of files", "Clear labels on what was AI-made"],
-  "cta": "Join the waitlist"},
- {"id": "grant_radar", "name": "Grant Radar", "status": "test", "headline": "Find the funders that fit your mission",
+  "points": [
+   "Uses free models first, your paid keys only within a cap you set",
+   "One art style across every asset",
+   "Playable build, not a pile of files",
+   "Clear labels on what was AI-made"
+  ],
+  "cta": "Join the waitlist",
+  "demos": [
+   [
+    "Play Nova Raid (space shooter)",
+    "../games/nova-raid/index.html"
+   ],
+   [
+    "Play Acorn Run (platformer)",
+    "../games/acorn-run/index.html"
+   ],
+   [
+    "Play Neon Break (breakout)",
+    "../games/neon-break/index.html"
+   ]
+  ],
+  "demo_note": "Each game below was made from one sentence by Model Studio in offline mode: no AI keys, $0."
+ },
+ {
+  "id": "grant_radar",
+  "name": "Grant Radar",
+  "status": "test",
+  "headline": "Find the funders that fit your mission",
   "sub": "Funder matching and deadline briefs built from Grants.gov and IRS foundation filings. A fraction of the price of the big grant databases, and it explains why each funder fits.",
-  "points": ["New federal opportunities matched to your mission daily", "Foundations that funded organizations like yours", "Weekly deadline brief", "Ask: who funds work like ours in our state?"],
-  "cta": "Get a free sample report"},
- {"id": "tariff_watch", "name": "Tariff Watch", "status": "test", "headline": "Know the day a tariff change hits your products",
+  "points": [
+   "New federal opportunities matched to your mission daily",
+   "Foundations that funded organizations like yours",
+   "Weekly deadline brief",
+   "Ask: who funds work like ours in our state?"
+  ],
+  "cta": "Get a free sample report",
+  "demos": [
+   [
+    "Sample brief: WA youth-literacy nonprofit",
+    "../grant-radar/wa-youth-literacy.html"
+   ],
+   [
+    "Sample brief: rural health clinic",
+    "../grant-radar/rural-health-clinic.html"
+   ],
+   [
+    "\"10 funders that fit\" sample report",
+    "../grant-radar/sample.html"
+   ]
+  ],
+  "demo_note": "Demo briefs use sample data shaped like Grants.gov records; the real product syncs live data daily."
+ },
+ {
+  "id": "tariff_watch",
+  "name": "Tariff Watch",
+  "status": "test",
+  "headline": "Know the day a tariff change hits your products",
   "sub": "Upload your tariff codes. When a Federal Register, USITC or CBP notice changes your duty, you get a plain-English alert that day, with what it costs you.",
-  "points": ["Watches the official sources daily", "Matched to your own codes, not a generic feed", "Impact brief in plain English", "No sales call, cancel anytime"],
-  "cta": "Join the waitlist"},
- {"id": "govcon_radar", "name": "GovCon Radar", "status": "test", "headline": "See which contracts expire before the RFP drops",
+  "points": [
+   "Watches the official sources daily",
+   "Matched to your own codes, not a generic feed",
+   "Impact brief in plain English",
+   "No sales call, cancel anytime"
+  ],
+  "cta": "Join the waitlist"
+ },
+ {
+  "id": "govcon_radar",
+  "name": "GovCon Radar",
+  "status": "test",
+  "headline": "See which contracts expire before the RFP drops",
   "sub": "Federal contracts in your NAICS codes that are ending in the next 18 months, plus new SAM.gov notices, in a weekly capture brief. Built on public USAspending and SAM data.",
-  "points": ["Recompete pipeline by agency and incumbent", "New notices matched to your codes", "Weekly brief you can forward to your team", "Ask: who holds the most work at this agency?"],
-  "cta": "Join the waitlist"}
+  "points": [
+   "Recompete pipeline by agency and incumbent",
+   "New notices matched to your codes",
+   "Weekly brief you can forward to your team",
+   "Ask: who holds the most work at this agency?"
+  ],
+  "cta": "Join the waitlist"
+ }
 ]

@@ -1,0 +1,168 @@
+{
+  "schema": "model-studio/design@1",
+  "title": "Nova Raid",
+  "pitch": "Pilot Daxfen's fighter through 3 waves and face the Eclipse Warden.",
+  "genre": "shooter",
+  "requested_genre": null,
+  "theme": "space",
+  "hero_name": "Daxfen",
+  "boss_name": "Eclipse Warden",
+  "mechanics": [
+    "8-way movement",
+    "hold to auto-fire",
+    "3 enemy waves per stage",
+    "enemy types: drones, weavers, gunships",
+    "power-ups: rapid fire, shield",
+    "multi-phase boss: Eclipse Warden"
+  ],
+  "controls": {
+    "Move": "Arrow keys / WASD",
+    "Fire": "Space (hold)",
+    "Pause": "P",
+    "Mute": "M"
+  },
+  "entities": [
+    {
+      "id": "player",
+      "sprite": "player",
+      "role": "player",
+      "name": "Daxfen",
+      "description": "the player's ship: fast, nimble, fires forward"
+    },
+    {
+      "id": "enemy_grunt",
+      "sprite": "enemy_grunt",
+      "role": "enemy",
+      "name": "Drone",
+      "description": "basic enemy, flies in formation, 1 hit"
+    },
+    {
+      "id": "enemy_weaver",
+      "sprite": "enemy_weaver",
+      "role": "enemy",
+      "name": "Weaver",
+      "description": "weaves side to side, 2 hits"
+    },
+    {
+      "id": "enemy_gunner",
+      "sprite": "enemy_gunner",
+      "role": "enemy",
+      "name": "Gunship",
+      "description": "armored, fires aimed shots, 3 hits"
+    },
+    {
+      "id": "boss",
+      "sprite": "boss",
+      "role": "boss",
+      "name": "Eclipse Warden",
+      "description": "huge multi-phase boss with spread, ring and spiral attacks"
+    },
+    {
+      "id": "bullet_player",
+      "sprite": "bullet_player",
+      "role": "projectile",
+      "name": "Bolt",
+      "description": "player shot"
+    },
+    {
+      "id": "bullet_enemy",
+      "sprite": "bullet_enemy",
+      "role": "projectile",
+      "name": "Plasma orb",
+      "description": "enemy shot"
+    },
+    {
+      "id": "powerup_rapid",
+      "sprite": "powerup_rapid",
+      "role": "pickup",
+      "name": "Rapid-fire core",
+      "description": "triple shot for 8 seconds"
+    },
+    {
+      "id": "powerup_shield",
+      "sprite": "powerup_shield",
+      "role": "pickup",
+      "name": "Shield cell",
+      "description": "absorbs one hit"
+    }
+  ],
+  "levels": {
+    "count": 1,
+    "waves_per_level": 3,
+    "boss": true,
+    "notes": "difficulty ramps each level; the last level holds the boss"
+  },
+  "win": "Destroy the Eclipse Warden and survive every wave.",
+  "lose": "Your ship is lost when you run out of lives.",
+  "style": {
+    "theme": "space",
+    "palette": {
+      "bg": "#0b1021",
+      "surface": "#1c2541",
+      "primary": "#4cc9f0",
+      "secondary": "#7209b7",
+      "accent": "#ffd166",
+      "danger": "#ef476f",
+      "highlight": "#ffffff",
+      "text": "#e0e6f5"
+    },
+    "shape_language": "angular, sharp silhouettes; triangles and chevrons for ships, circles for energy",
+    "mood": "tense, heroic, arcade",
+    "line": "bold outlines in the bg color, flat fills, simple readable silhouettes",
+    "rules": [
+      "player always uses primary",
+      "enemies use secondary",
+      "danger/projectiles use danger",
+      "pickups use accent",
+      "terrain uses surface",
+      "no text inside sprites"
+    ]
+  },
+  "audio": {
+    "mood": "tense, heroic, arcade",
+    "cues": [
+      {
+        "id": "shoot"
+      },
+      {
+        "id": "hit"
+      },
+      {
+        "id": "explode"
+      },
+      {
+        "id": "powerup"
+      },
+      {
+        "id": "hurt"
+      },
+      {
+        "id": "boss"
+      },
+      {
+        "id": "shoot_enemy"
+      },
+      {
+        "id": "clear"
+      },
+      {
+        "id": "win"
+      },
+      {
+        "id": "lose"
+      }
+    ]
+  },
+  "params": {
+    "lives": 3,
+    "playerSpeed": 300,
+    "fireRate": 7,
+    "bulletSpeed": 620,
+    "enemySpeed": 1.0,
+    "enemyFireRate": 1.0,
+    "bossHp": 60,
+    "powerupChance": 0.12
+  },
+  "source_prompt": "a top-down space shooter with three waves and a boss",
+  "ip_notice": null
+}

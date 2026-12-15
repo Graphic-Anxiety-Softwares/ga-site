@@ -1,0 +1,174 @@
+{
+  "schema": "model-studio/design@1",
+  "title": "Vector Shatter",
+  "pitch": "Smash through 3 stages of bricks.",
+  "genre": "breakout",
+  "requested_genre": null,
+  "theme": "neon",
+  "hero_name": "Rhodot",
+  "boss_name": "Null Sentinel",
+  "mechanics": [
+    "paddle with angle control",
+    "multi-hit and unbreakable bricks",
+    "power-ups: multiball, wide paddle",
+    "ball speeds up over time"
+  ],
+  "controls": {
+    "Move": "Arrow keys / mouse / touch",
+    "Launch": "Space or click",
+    "Pause": "P",
+    "Mute": "M"
+  },
+  "entities": [
+    {
+      "id": "paddle",
+      "sprite": "paddle",
+      "role": "player",
+      "name": "Rhodot",
+      "description": "the player's paddle"
+    },
+    {
+      "id": "ball",
+      "sprite": "ball",
+      "role": "projectile",
+      "name": "Core",
+      "description": "the ball"
+    },
+    {
+      "id": "brick_1",
+      "sprite": "brick_1",
+      "role": "block",
+      "name": "Brick",
+      "description": "breaks in 1 hit"
+    },
+    {
+      "id": "brick_2",
+      "sprite": "brick_2",
+      "role": "block",
+      "name": "Reinforced brick",
+      "description": "breaks in 2 hits"
+    },
+    {
+      "id": "brick_3",
+      "sprite": "brick_3",
+      "role": "block",
+      "name": "Armored brick",
+      "description": "breaks in 3 hits"
+    },
+    {
+      "id": "brick_hard",
+      "sprite": "brick_hard",
+      "role": "block",
+      "name": "Bedrock",
+      "description": "unbreakable"
+    },
+    {
+      "id": "boss",
+      "sprite": "boss",
+      "role": "boss",
+      "name": "Null Sentinel",
+      "description": "a moving fortress that shoots at the paddle"
+    },
+    {
+      "id": "powerup_multi",
+      "sprite": "powerup_multi",
+      "role": "pickup",
+      "name": "Splitter",
+      "description": "splits every ball into three"
+    },
+    {
+      "id": "powerup_wide",
+      "sprite": "powerup_wide",
+      "role": "pickup",
+      "name": "Expander",
+      "description": "wider paddle for 12 seconds"
+    },
+    {
+      "id": "bullet_enemy",
+      "sprite": "bullet_enemy",
+      "role": "projectile",
+      "name": "Boss shot",
+      "description": "boss projectile; dodge it"
+    }
+  ],
+  "levels": {
+    "count": 3,
+    "waves_per_level": null,
+    "boss": false,
+    "notes": "difficulty ramps each level"
+  },
+  "win": "Clear every brick on every stage.",
+  "lose": "Game over when your last ball is lost.",
+  "style": {
+    "theme": "neon",
+    "palette": {
+      "bg": "#0d0221",
+      "surface": "#261447",
+      "primary": "#2de2e6",
+      "secondary": "#f706cf",
+      "accent": "#f9c80e",
+      "danger": "#ff3864",
+      "highlight": "#ffffff",
+      "text": "#f0e6ff"
+    },
+    "shape_language": "thin glowing outlines, geometric polygons, hard edges",
+    "mood": "energetic, synthy",
+    "line": "bold outlines in the bg color, flat fills, simple readable silhouettes",
+    "rules": [
+      "player always uses primary",
+      "enemies use secondary",
+      "danger/projectiles use danger",
+      "pickups use accent",
+      "terrain uses surface",
+      "no text inside sprites"
+    ]
+  },
+  "audio": {
+    "mood": "energetic, synthy",
+    "cues": [
+      {
+        "id": "launch"
+      },
+      {
+        "id": "bounce"
+      },
+      {
+        "id": "brick"
+      },
+      {
+        "id": "powerup"
+      },
+      {
+        "id": "hit"
+      },
+      {
+        "id": "hurt"
+      },
+      {
+        "id": "explode"
+      },
+      {
+        "id": "shoot_enemy"
+      },
+      {
+        "id": "clear"
+      },
+      {
+        "id": "win"
+      },
+      {
+        "id": "lose"
+      }
+    ]
+  },
+  "params": {
+    "lives": 3,
+    "paddleSpeed": 560,
+    "ballSpeed": 360,
+    "powerupChance": 0.15,
+    "bossHp": 24,
+    "enemyFireRate": 1.0
+  },
+  "source_prompt": "a neon breakout game with power-ups",
+  "ip_notice": null
+}
