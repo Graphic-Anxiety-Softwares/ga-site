@@ -83,7 +83,22 @@
    "Impact brief in plain English",
    "No sales call, cancel anytime"
   ],
-  "cta": "Join the waitlist"
+  "cta": "Join the waitlist",
+  "demos": [
+   [
+    "Sample brief: electronics importer (China)",
+    "../tariff-watch/electronics-importer-cn.html"
+   ],
+   [
+    "Sample brief: furniture importer (Vietnam)",
+    "../tariff-watch/furniture-importer-vn.html"
+   ],
+   [
+    "Free sample alert report",
+    "../tariff-watch/sample.html"
+   ]
+  ],
+  "demo_note": "Demo briefs use sample notices shaped like Federal Register records; the real product reads the live Federal Register daily. Not customs or legal advice."
  },
  {
   "id": "govcon_radar",
@@ -97,6 +112,13 @@
    "Weekly brief you can forward to your team",
    "Ask: who holds the most work at this agency?"
   ],
-  "cta": "Join the waitlist"
+  "cta": "Join the waitlist",
+  "demos": [
+   [
+    "Sample capture brief: IT services firm targeting VA and DHS",
+    "../govcon-radar/it-services-va-dhs.html"
+   ]
+  ],
+  "demo_note": "Demo brief uses sample records shaped like USAspending and SAM.gov data; the real product syncs live data."
  }
 ]
