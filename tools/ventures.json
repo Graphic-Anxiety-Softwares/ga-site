@@ -1,31 +1,29 @@
 [
  {
-  "id": "meridian_local",
-  "name": "Meridian Local",
-  "status": "live",
-  "headline": "Your company's data, understood in an afternoon",
-  "sub": "Point it at your CRM, ERP and ticketing exports. It works out how everything connects, shows its reasoning, and answers questions with the exact records behind each answer. Runs on your machine with your own AI key.",
+  "id": "graphic_anxiety_local",
+  "name": "Graphic Anxiety Local",
+  "status": "development",
+  "headline": "Your company's data, understood on your own machine",
+  "sub": "A local assistant for company data. The idea: point it at your CRM, ERP and ticketing exports, let it work out how everything connects, and get answers with the exact records behind each one. It is designed to run on your own machine.",
   "points": [
-   "Finds the same customer across systems, even with different ID formats",
-   "Every answer cites its source rows",
-   "Suggested changes wait for a person to approve them",
-   "Your data never leaves your machine"
+   "Planned: find the same customer across systems, even with different ID formats",
+   "Planned: every answer cites its source rows",
+   "Planned: suggested changes wait for a person to approve them",
+   "Design goal: your data stays on your machine"
   ],
-  "cta": "Get early access"
+  "division": "software"
  },
  {
   "id": "model_studio",
   "name": "Model Studio",
-  "status": "test",
+  "status": "development",
   "headline": "Describe a game. Get a playable build.",
-  "sub": "One conversation. Each part of your project goes to the AI that's best at it: code, sprites, music, sound and levels. A shared style guide keeps it looking like one game, and you see exactly what every part cost.",
+  "sub": "An experiment in making games from a written description: each part of a project (code, sprites, music, sound, levels) goes to the tool best suited to it, with a shared style guide so it reads as one game.",
   "points": [
-   "Uses free models first, your paid keys only within a cap you set",
-   "One art style across every asset",
-   "Playable build, not a pile of files",
-   "Clear labels on what was AI-made"
+   "Planned: one art style across every asset",
+   "Planned: a playable build, not a pile of files",
+   "Planned: clear labels on what was AI-made"
   ],
-  "cta": "Join the waitlist",
   "demos": [
    [
     "Play Nova Raid (space shooter)",
@@ -40,21 +38,21 @@
     "../games/neon-break/index.html"
    ]
   ],
-  "demo_note": "Each game below was made from one sentence by Model Studio in offline mode: no AI keys, $0."
+  "demo_note": "The three games below are early prototypes made from one sentence each by Model Studio in offline mode, with no AI keys. Model Studio is in development.",
+  "division": "games"
  },
  {
   "id": "grant_radar",
   "name": "Grant Radar",
-  "status": "test",
+  "status": "development",
   "headline": "Find the funders that fit your mission",
-  "sub": "Funder matching and deadline briefs built from Grants.gov and IRS foundation filings. A fraction of the price of the big grant databases, and it explains why each funder fits.",
+  "sub": "Planned funder matching and deadline briefs built from public Grants.gov data and IRS foundation filings, with an explanation of why each funder fits.",
   "points": [
-   "New federal opportunities matched to your mission daily",
-   "Foundations that funded organizations like yours",
-   "Weekly deadline brief",
-   "Ask: who funds work like ours in our state?"
+   "Planned: new federal opportunities matched to your mission",
+   "Planned: foundations that funded organizations like yours",
+   "Planned: a weekly deadline brief",
+   "Planned: questions such as who funds work like ours in our state?"
   ],
-  "cta": "Get a free sample report",
   "demos": [
    [
     "Sample brief: WA youth-literacy nonprofit",
@@ -65,25 +63,24 @@
     "../grant-radar/rural-health-clinic.html"
    ],
    [
-    "\"10 funders that fit\" sample report",
+    "Sample report: funders that fit a mission",
     "../grant-radar/sample.html"
    ]
   ],
-  "demo_note": "Demo briefs use sample data shaped like Grants.gov records; the real product syncs live data daily."
+  "demo_note": "The sample briefs use made-up data shaped like Grants.gov records. The product is in development.",
+  "division": "software"
  },
  {
   "id": "tariff_watch",
   "name": "Tariff Watch",
-  "status": "test",
+  "status": "development",
   "headline": "Know the day a tariff change hits your products",
-  "sub": "Upload your tariff codes. When a Federal Register, USITC or CBP notice changes your duty, you get a plain-English alert that day, with what it costs you.",
+  "sub": "Planned alerts for when a Federal Register, USITC or CBP notice changes the duty on your tariff codes, in plain English with the likely effect on you.",
   "points": [
-   "Watches the official sources daily",
-   "Matched to your own codes, not a generic feed",
-   "Impact brief in plain English",
-   "No sales call, cancel anytime"
+   "Planned: watch the official sources",
+   "Planned: matched to your own codes, not a generic feed",
+   "Planned: impact brief in plain English"
   ],
-  "cta": "Join the waitlist",
   "demos": [
    [
     "Sample brief: electronics importer (China)",
@@ -94,31 +91,32 @@
     "../tariff-watch/furniture-importer-vn.html"
    ],
    [
-    "Free sample alert report",
+    "Sample alert report",
     "../tariff-watch/sample.html"
    ]
   ],
-  "demo_note": "Demo briefs use sample notices shaped like Federal Register records; the real product reads the live Federal Register daily. Not customs or legal advice."
+  "demo_note": "The sample briefs use made-up notices shaped like Federal Register records. The product is in development. Not customs or legal advice.",
+  "division": "software"
  },
  {
   "id": "govcon_radar",
   "name": "GovCon Radar",
-  "status": "test",
+  "status": "development",
   "headline": "See which contracts expire before the RFP drops",
-  "sub": "Federal contracts in your NAICS codes that are ending in the next 18 months, plus new SAM.gov notices, in a weekly capture brief. Built on public USAspending and SAM data.",
+  "sub": "Planned view of federal contracts in your NAICS codes that are ending in the next 18 months, plus new SAM.gov notices, in a weekly capture brief built on public USAspending and SAM data.",
   "points": [
-   "Recompete pipeline by agency and incumbent",
-   "New notices matched to your codes",
-   "Weekly brief you can forward to your team",
-   "Ask: who holds the most work at this agency?"
+   "Planned: recompete pipeline by agency and incumbent",
+   "Planned: new notices matched to your codes",
+   "Planned: a weekly brief you can forward to your team",
+   "Planned: questions such as who holds the most work at this agency?"
   ],
-  "cta": "Join the waitlist",
   "demos": [
    [
     "Sample capture brief: IT services firm targeting VA and DHS",
     "../govcon-radar/it-services-va-dhs.html"
    ]
   ],
-  "demo_note": "Demo brief uses sample records shaped like USAspending and SAM.gov data; the real product syncs live data."
+  "demo_note": "The sample brief uses made-up records shaped like USAspending and SAM.gov data. The product is in development.",
+  "division": "software"
  }
 ]

@@ -34,3 +34,5 @@ Built with Model Studio 0.1.0 on 2026-12-15 (template code mode).
 
 Parts marked AI-generated were produced by the listed provider and model; use of those outputs is subject to that provider's terms.
 All characters, names and art are original to this build.
+
+Studio: Graphic Anxiety Games. This build is an early prototype.
